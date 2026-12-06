@@ -1,6 +1,6 @@
-# Troubleshooting Deckary PowerPoint MCP
+# Troubleshooting OCOR PowerPoint MCP
 
-## Claude Code does not show Deckary
+## Claude Code does not show OCOR
 
 Confirm the server was added:
 
@@ -18,7 +18,7 @@ Then start Claude Code and open `/mcp` to check the connection status.
 
 ## Sign-in keeps repeating
 
-Remove the Deckary server, add it again, and complete OAuth with the intended Deckary account:
+Remove the OCOR server, add it again, and complete OAuth with the intended OCOR account:
 
 ```bash
 claude mcp remove deckary
@@ -31,10 +31,10 @@ If the browser callback fails after a successful sign-in, follow the callback gu
 
 Check all of the following:
 
-1. The Deckary Office add-in is installed in desktop PowerPoint.
-2. The Deckary task pane is open and signed in with the same account used for MCP OAuth.
+1. The OCOR Office add-in is installed in desktop PowerPoint.
+2. The OCOR task pane is open and signed in with the same account used for MCP OAuth.
 3. A presentation is open.
-4. The **MCP** toggle in the Deckary task pane is on.
+4. The **MCP** toggle in the OCOR task pane is on.
 5. The task pane still shows a connected sharing state.
 
 Ask the agent to run `list_live_presentations` again after fixing the session.
@@ -49,11 +49,11 @@ Do not repeat the write automatically. Reconnect if needed, read the current pre
 
 ## The live presentation disappears
 
-Live sessions are ephemeral. Reopen the Deckary task pane if it was closed, confirm the account is signed in, and turn MCP sharing on. A presentation that is not actively shared is intentionally unavailable to the remote agent.
+Live sessions are ephemeral. Reopen the OCOR task pane if it was closed, confirm the account is signed in, and turn MCP sharing on. A presentation that is not actively shared is intentionally unavailable to the remote agent.
 
 ## Saved browser decks appear, but the open PowerPoint does not
 
-The two interfaces use the same endpoint but separate permissions and artifact boundaries. Saved Deckary Web Builder access does not automatically grant live PowerPoint access. Complete the live-PowerPoint OAuth permission and enable the add-in sharing session.
+The two interfaces use the same endpoint but separate permissions and artifact boundaries. Saved OCOR Web Builder access does not automatically grant live PowerPoint access. Complete the live-PowerPoint OAuth permission and enable the add-in sharing session.
 
 ## Reporting a reproducible documentation or setup problem
 
